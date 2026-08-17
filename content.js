@@ -64,7 +64,7 @@ if (window.__bili_fengjian__) {
       "image (8).png",
       "image (9).png"
     ];
-    // IMAGE_FILES_END
+// IMAGE_FILES_END
 
     // ==================== 状态管理 ====================
     var enabled = true;
