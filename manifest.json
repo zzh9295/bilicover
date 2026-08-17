@@ -1,40 +1,27 @@
 {
   "manifest_version": 3,
   "name": "bili封见主义",
-  "version": "1.0.0",
-  "description": "使用images文件夹里的图像随机覆盖B站视频、直播、广告的所有封面",
+  "version": "0.1.0",
+  "description": "使用images文件夹里的图像随机覆盖B站所有封面",
   "icons": {
     "16": "icons/铸币大头.png",
     "48": "icons/铸币大头.png",
     "128": "icons/铸币大头.png"
   },
-  "permissions": [
-    "scripting",
-    "storage"
-  ],
+  "permissions": ["storage"],
   "host_permissions": [
-    "*://*.bilibili.com/*",
-    "*://bilibili.com/*"
+    "*://*.bilibili.com/*"
   ],
-  "background": {
-    "service_worker": "background.js"
-  },
   "content_scripts": [
     {
-      "matches": [
-        "*://*.bilibili.com/*",
-        "*://bilibili.com/*"
-      ],
+      "matches": ["*://*.bilibili.com/*"],
       "js": ["content.js"],
-      "run_at": "document_start"
+      "run_at": "document_idle"
     }
   ],
   "web_accessible_resources": [
     {
-      "matches": [
-        "*://*.bilibili.com/*",
-        "*://bilibili.com/*"
-      ],
+      "matches": ["*://*.bilibili.com/*"],
       "resources": ["images/*"]
     }
   ],
@@ -45,5 +32,8 @@
       "48": "icons/铸币大头.png",
       "128": "icons/铸币大头.png"
     }
+  },
+  "background": {
+    "service_worker": "background.js"
   }
 }
