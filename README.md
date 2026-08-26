@@ -2,6 +2,8 @@
 
 Chrome 浏览器扩展，使用 `images/` 文件夹里的图片随机覆盖 B 站所有封面（视频、直播、广告）。
 
+![效果](bg.png)
+
 ## 安装
 
 1. Chrome 打开 `chrome://extensions/`
